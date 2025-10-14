@@ -1,4 +1,4 @@
-/** layout.jsx - Emily Kotsis-Wilder - 301505192 - 200925 **/
+/** layout.jsx - Emily Kotsis-Wilder - 301505192 - 220925 **/
 
 import React from 'react';
 import { Link } from 'react-router-dom';
@@ -10,8 +10,8 @@ return (
  <h1>My Portfolio</h1>
  <nav>
  <Link to="/">Home</Link> | <Link to="/about">About</Link> |
-<Link to="/services">Services</Link>| <Link
-to="/project">Project</Link>| <Link to="/contact">Contact</Link>
+ <Link to="/services">Services</Link>| <Link
+ to="/project">Project</Link>| <Link to="/contact">Contact</Link>
  </nav>
  <br/>
  <hr />
